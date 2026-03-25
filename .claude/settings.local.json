@@ -1,0 +1,21 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(pip install:*)",
+      "Bash(python -c \":*)",
+      "Bash(python -m pip install pymupdf)",
+      "Bash(npm -v)",
+      "Bash(npm install:*)",
+      "Bash(node:*)",
+      "Bash(node --require ./node_modules/pdf-parse/dist/pdf-parse.js -e \"console.log\\(''''hi''''\\)\")",
+      "Bash(python3 -c \":*)",
+      "Bash(where python3.exe)",
+      "Bash(where python.exe)",
+      "Bash(where py.exe)",
+      "Bash(npm list:*)",
+      "Bash(npx --yes pdf-parse-cli)",
+      "Read(//c/tmp/**)",
+      "Bash(npm init:*)"
+    ]
+  }
+}

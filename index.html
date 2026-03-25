@@ -1,0 +1,1283 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Boscent Supplements — Premium Clinical Formulas</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;1,9..40,300&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<!-- ============================================================
+   ANNOUNCEMENT BAR
+   ============================================================ -->
+<div class="announcement-bar" role="banner" aria-label="Site announcements">
+  <div class="announcement-track">
+    <!-- Set 1 -->
+    <div class="announcement-item">Free Shipping on Orders Over $60</div>
+    <div class="announcement-item">Subscribe &amp; Save 20% — Cancel Anytime</div>
+    <div class="announcement-item">30-Day Money-Back Guarantee</div>
+    <div class="announcement-item">Third-Party Tested. GMP Certified.</div>
+    <!-- Set 2 (duplicate for seamless loop) -->
+    <div class="announcement-item">Free Shipping on Orders Over $60</div>
+    <div class="announcement-item">Subscribe &amp; Save 20% — Cancel Anytime</div>
+    <div class="announcement-item">30-Day Money-Back Guarantee</div>
+    <div class="announcement-item">Third-Party Tested. GMP Certified.</div>
+  </div>
+  <button class="announcement-dismiss" aria-label="Dismiss announcement" onclick="this.parentElement.classList.add('dismissed')">✕</button>
+</div>
+
+<!-- ============================================================
+   NAVIGATION
+   ============================================================ -->
+<nav class="nav" role="navigation" aria-label="Main navigation">
+    <div class="nav-inner">
+      <a href="#" class="nav-logo">BOSCENT<span>.</span></a>
+      <ul class="nav-links">
+        <li><a href="#products">Shop</a></li>
+        <li><a href="#ingredients">Ingredients</a></li>
+        <li><a href="#bundles">Bundles</a></li>
+        <li><a href="#about">About</a></li>
+      </ul>
+      <div class="nav-right">
+        <a href="#quiz" class="btn-quiz">Take the Quiz →</a>
+        <button class="nav-cart" aria-label="Cart (0 items)">🛒</button>
+        <button class="nav-hamburger" aria-label="Open menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+
+      </div>
+    </div>
+</nav>
+
+<!-- Mobile Nav Drawer -->
+<div class="nav-drawer-overlay" id="navOverlay"></div>
+<div class="nav-drawer" id="navDrawer" aria-hidden="true">
+  <a href="#products" class="nav-drawer-link">Shop</a>
+  <a href="#ingredients" class="nav-drawer-link">Ingredients</a>
+  <a href="#bundles" class="nav-drawer-link">Bundles</a>
+  <a href="#about" class="nav-drawer-link">About</a>
+  <a href="#quiz" class="btn-quiz">Take the Quiz →</a>
+</div>
+
+<!-- ============================================================
+   M1 — HERO BANNER
+   ============================================================ -->
+<section class="hero" role="main">
+  <div class="hero-bg-gfx" aria-hidden="true"></div>
+  <div class="hero-grid-lines" aria-hidden="true"></div>
+  <div class="container">
+    <div class="hero-inner">
+      <!-- Left: Copy -->
+      <div class="hero-copy fade-up visible">
+        <div class="hero-eyebrow">
+          <span>⬡</span> Clinical-Dose Supplements
+        </div>
+        <h1 class="hero-headline">
+          Science That<br>
+          <em>Actually</em><br>
+          Works.
+        </h1>
+        <p class="hero-subheadline">
+          Every ingredient. Every dose. Fully transparent, 
+          third-party tested, and clinically dosed — so your body 
+          gets exactly what the research says it needs.
+        </p>
+
+        <!-- Subscription Toggle -->
+        <div class="hero-toggle-row">
+          <span class="hero-toggle-label">Select purchase type:</span>
+          <div class="sub-toggle" role="group" aria-label="Purchase type">
+            <button class="sub-toggle-btn active" aria-pressed="true">
+              Subscribe &amp; Save <span class="save-badge">20%</span>
+            </button>
+            <button class="sub-toggle-btn" aria-pressed="false">One-Time</button>
+          </div>
+        </div>
+
+        <!-- Price display -->
+        <div class="hero-price-row">
+          <span class="hero-price-main">$35.99</span>
+          <span class="hero-price-strike">$44.99</span>
+          <span class="hero-price-period">/ month</span>
+        </div>
+
+        <!-- CTA Row -->
+        <div class="hero-cta-row">
+          <button class="btn-primary lg" aria-label="Start subscription">
+            Start Subscription →
+          </button>
+          <button class="btn-secondary" aria-label="Shop all products">
+            Shop All Products
+          </button>
+        </div>
+
+        <!-- Trust Row -->
+        <div class="hero-trust-row">
+          <div class="stars-meta">
+            <div class="stars" aria-label="4.9 star rating">★★★★★</div>
+            <strong>4.9</strong>
+            <span>· 2,400+ Reviews</span>
+          </div>
+          <div class="hero-trust-item">
+            <svg class="hero-trust-icon" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M8 1a7 7 0 1 0 0 14A7 7 0 0 0 8 1zm0 3a2 2 0 1 1 0 4 2 2 0 0 1 0-4zm-4 7.5a5 5 0 0 1 8 0" stroke="currentColor" stroke-width="1.3" fill="none"/></svg>
+            15,000+ Customers
+          </div>
+          <div class="hero-trust-item">
+            <svg class="hero-trust-icon" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M8 2L9.5 6h4L10 8.5l1.5 4L8 10l-3.5 2.5L6 8.5 2.5 6h4L8 2z" fill="currentColor"/></svg>
+            GMP Certified
+          </div>
+          <div class="hero-trust-item">
+            <svg class="hero-trust-icon" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M8 1l1.8 5.5H15L10.1 10l1.8 5.5L8 12l-3.9 3.5L5.9 10 1 6.5h5.2z" fill="currentColor"/></svg>
+            3rd-Party Tested
+          </div>
+          <div class="hero-trust-item">
+            <svg class="hero-trust-icon" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M8 1L10 6h5L11 9l2 5-5-3-5 3 2-5L1 6h5z" fill="currentColor"/></svg>
+            30-Day Guarantee
+          </div>
+        </div>
+      </div>
+
+      <!-- Right: Product Visual -->
+      <div class="hero-visual" aria-hidden="true">
+        <div class="hero-product-glow"></div>
+
+        <!-- Main Product Card -->
+        <div class="hero-product-img">
+          <div class="product-mockup-label">Boscent</div>
+          <div class="product-mockup-circle">💊</div>
+          <div class="product-mockup-name">Apigenin 100mg</div>
+          <div class="product-mockup-dose">100mg · 60 Capsules</div>
+          <div class="product-mockup-badge">Clinical Dose ✓</div>
+        </div>
+
+        <!-- Floating Cards -->
+        <div class="hero-floating-card hero-float-1">
+          <div class="float-label">Subscribe Price</div>
+          <div class="float-value green">$35.99/mo</div>
+          <div style="font-size:0.75rem; color:rgba(255,255,255,0.4); margin-top:2px;">Save 20%</div>
+        </div>
+        <div class="hero-floating-card hero-float-2">
+          <div class="float-label">Reviews</div>
+          <div class="stars" style="margin-bottom:2px;">★★★★★</div>
+          <div class="float-value" style="font-size:0.9rem;">2,400+ customers</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+   M2 — TRUST BAR
+   ============================================================ -->
+<div class="trust-bar" role="complementary" aria-label="Trust signals">
+  <div class="trust-track">
+    <!-- Set 1 -->
+    <div class="trust-item"><span class="trust-icon">★</span> 4.9/5 · 2,400 Reviews</div>
+    <div class="trust-item"><span class="trust-icon">✓</span> 15,000+ Customers</div>
+    <div class="trust-item"><span class="trust-icon">🛡</span> GMP Certified Facility</div>
+    <div class="trust-item"><span class="trust-icon">🔬</span> Third-Party Tested</div>
+    <div class="trust-item"><span class="trust-press-logo">Forbes</span></div>
+    <div class="trust-item"><span class="trust-press-logo">Healthline</span></div>
+    <div class="trust-item"><span class="trust-press-logo">Men's Health</span></div>
+    <div class="trust-item"><span class="trust-press-logo">Shape</span></div>
+    <div class="trust-item"><span class="trust-press-logo">Examine.com</span></div>
+    <!-- Set 2 (duplicate for marquee on mobile) -->
+    <div class="trust-item trust-item-dup"><span class="trust-icon">★</span> 4.9/5 · 2,400 Reviews</div>
+    <div class="trust-item trust-item-dup"><span class="trust-icon">✓</span> 15,000+ Customers</div>
+    <div class="trust-item trust-item-dup"><span class="trust-icon">🛡</span> GMP Certified Facility</div>
+    <div class="trust-item trust-item-dup"><span class="trust-icon">🔬</span> Third-Party Tested</div>
+    <div class="trust-item trust-item-dup"><span class="trust-press-logo">Forbes</span></div>
+    <div class="trust-item trust-item-dup"><span class="trust-press-logo">Healthline</span></div>
+    <div class="trust-item trust-item-dup"><span class="trust-press-logo">Men's Health</span></div>
+    <div class="trust-item trust-item-dup"><span class="trust-press-logo">Shape</span></div>
+    <div class="trust-item trust-item-dup"><span class="trust-press-logo">Examine.com</span></div>
+  </div>
+</div>
+
+<!-- ============================================================
+   M3 — PROBLEM FRAME
+   ============================================================ -->
+<section class="problem-frame" id="problem">
+  <div class="container">
+    <div class="problem-inner">
+      <!-- Left: Copy -->
+      <div class="problem-copy fade-up">
+        <div class="section-eyebrow">The problem</div>
+        <h2 class="section-headline">
+          Most Supplements<br>
+          Are <em>Failing</em> You.
+        </h2>
+        <p style="font-size:var(--t-body-md); color:rgba(255,255,255,0.55); line-height:1.7; max-width:480px; margin-bottom:var(--sp-4);">
+          The market is flooded with underdosed proprietary blends, 
+          misleading labels, and ingredients that have never been 
+          tested in humans. You deserve better.
+        </p>
+        <ul class="problem-list" role="list">
+          <li class="problem-item">
+            <div class="problem-x" aria-hidden="true">✕</div>
+            <span class="problem-text">Proprietary blends that hide underdosed, ineffective amounts of each ingredient</span>
+          </li>
+          <li class="problem-item">
+            <div class="problem-x" aria-hidden="true">✕</div>
+            <span class="problem-text">No third-party testing — you're trusting a label with no external verification</span>
+          </li>
+          <li class="problem-item">
+            <div class="problem-x" aria-hidden="true">✕</div>
+            <span class="problem-text">Proprietary forms that aren't absorbed as effectively as premium alternatives</span>
+          </li>
+          <li class="problem-item">
+            <div class="problem-x" aria-hidden="true">✕</div>
+            <span class="problem-text">Fillers, artificial colours, and unnecessary additives in every capsule</span>
+          </li>
+          <li class="problem-item">
+            <div class="problem-x" aria-hidden="true">✕</div>
+            <span class="problem-text">Marketing-driven formulations built to impress on the label, not in your body</span>
+          </li>
+          <li class="problem-item">
+            <div class="problem-x" aria-hidden="true">✕</div>
+            <span class="problem-text">Paying premium prices for doses 5x lower than what clinical studies actually used</span>
+          </li>
+        </ul>
+      </div>
+
+      <!-- Right: Image -->
+      <div class="problem-image fade-up" style="animation-delay:0.15s">
+        <div class="problem-image-placeholder">
+          <div class="image-placeholder-icon">📸</div>
+          <div style="font-size:var(--t-body-sm); color:rgba(255,255,255,0.15);">Lifestyle / chaos flatlay</div>
+          <div class="image-placeholder-label">Desaturated lifestyle image — supplements + clutter + frustration visual</div>
+        </div>
+        <div class="problem-image-overlay"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+   M4 — SOLUTION BRIDGE (STAT BAND)
+   ============================================================ -->
+<section class="stat-band" id="solution">
+  <div class="container">
+    <div class="stat-band-inner fade-up">
+      <div class="section-eyebrow" style="justify-content:center">The Boscent Standard</div>
+      <h2 class="stat-band-headline">Built Different. <span style="color:var(--c-green)">Proven Different.</span></h2>
+    </div>
+    <div class="stat-grid fade-up" role="list" aria-label="Key statistics">
+      <div class="stat-item" role="listitem">
+        <div class="stat-number">60+</div>
+        <div class="stat-label">Clinically Studied Ingredients</div>
+      </div>
+      <div class="stat-item" role="listitem">
+        <div class="stat-number">7</div>
+        <div class="stat-label">Precision Formulas</div>
+      </div>
+      <div class="stat-item" role="listitem">
+        <div class="stat-number">100%</div>
+        <div class="stat-label">Transparent Labels</div>
+      </div>
+      <div class="stat-item" role="listitem">
+        <div class="stat-number">30</div>
+        <div class="stat-label">Day Guarantee</div>
+      </div>
+    </div>
+    <div class="stat-band-cta fade-up">
+      <button class="btn-primary lg">Explore Our Formulas →</button>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+   M5 — PRODUCT SHOWCASE GRID
+   ============================================================ -->
+<section class="product-grid-section" id="products">
+  <div class="container">
+    <div class="section-header fade-up">
+      <div class="section-eyebrow" style="justify-content:center;">Our Formulas</div>
+      <h2 class="section-headline" style="text-align:center;">
+        Every Product. <em>Every Dose.</em><br>Fully Transparent.
+      </h2>
+      <div class="section-divider"></div>
+    </div>
+
+    <!-- Filter Pills -->
+    <div class="filter-pills" role="group" aria-label="Filter products by goal">
+      <button class="filter-pill active" data-filter="all">All</button>
+      <button class="filter-pill" data-filter="sleep">Sleep</button>
+      <button class="filter-pill" data-filter="performance">Performance</button>
+      <button class="filter-pill" data-filter="longevity">Longevity</button>
+    </div>
+
+    <!-- Product Grid (3×2 = 6 products, 7th below) -->
+    <div class="product-grid fade-up" role="list">
+
+      <!-- P1: Apigenin -->
+      <article class="product-card" role="listitem" data-category="sleep">
+        <div class="product-card-image">
+          <div class="product-card-img-placeholder">
+            <div class="product-circle">A</div>
+          </div>
+          <div class="card-goal-tag">Sleep</div>
+          <div class="card-clinical-badge">Clinical Dose</div>
+        </div>
+        <div class="product-card-body">
+          <div class="product-benefit-tag">Deeper Sleep · No Dependency</div>
+          <h3 class="product-card-name">Apigenin 100mg</h3>
+          <div class="product-card-stars">
+            <div class="stars" aria-label="5 stars">★★★★★</div>
+            <span style="font-size:var(--t-micro); color:rgba(255,255,255,0.4);">(312)</span>
+          </div>
+          <div class="product-price-row">
+            <span class="price-subscribe">$35.99</span>
+            <span class="price-onetime">$44.99</span>
+          </div>
+          <div style="font-size:var(--t-micro); color:var(--c-green); margin-bottom:var(--sp-4);">Subscribe &amp; Save 20%</div>
+          <button class="product-card-cta" aria-label="Shop Apigenin 100mg">Shop Now →</button>
+        </div>
+      </article>
+
+      <!-- P2: Cistanche -->
+      <article class="product-card" role="listitem" data-category="performance">
+        <div class="product-card-image">
+          <div class="product-card-img-placeholder">
+            <div class="product-circle">C</div>
+          </div>
+          <div class="card-goal-tag">Performance</div>
+          <div class="card-clinical-badge">Clinical Dose</div>
+        </div>
+        <div class="product-card-body">
+          <div class="product-benefit-tag">Testosterone · Vitality</div>
+          <h3 class="product-card-name">Cistanche Tubulosa 500mg</h3>
+          <div class="product-card-stars">
+            <div class="stars" aria-label="5 stars">★★★★★</div>
+            <span style="font-size:var(--t-micro); color:rgba(255,255,255,0.4);">(187)</span>
+          </div>
+          <div class="product-price-row">
+            <span class="price-subscribe">$39.99</span>
+            <span class="price-onetime">$49.99</span>
+          </div>
+          <div style="font-size:var(--t-micro); color:var(--c-green); margin-bottom:var(--sp-4);">Subscribe &amp; Save 20%</div>
+          <button class="product-card-cta" aria-label="Shop Cistanche Tubulosa">Shop Now →</button>
+        </div>
+      </article>
+
+      <!-- P3: Lumbrokinase -->
+      <article class="product-card" role="listitem" data-category="longevity">
+        <div class="product-card-image">
+          <div class="product-card-img-placeholder">
+            <div class="product-circle">L</div>
+          </div>
+          <div class="card-goal-tag">Longevity</div>
+          <div class="card-clinical-badge">Clinical Dose</div>
+        </div>
+        <div class="product-card-body">
+          <div class="product-benefit-tag">Cardiovascular · Circulation</div>
+          <h3 class="product-card-name">Lumbrokinase Enzymes 40mg</h3>
+          <div class="product-card-stars">
+            <div class="stars" aria-label="4.9 stars">★★★★★</div>
+            <span style="font-size:var(--t-micro); color:rgba(255,255,255,0.4);">(94)</span>
+          </div>
+          <div class="product-price-row">
+            <span class="price-subscribe">$47.99</span>
+            <span class="price-onetime">$59.99</span>
+          </div>
+          <div style="font-size:var(--t-micro); color:var(--c-green); margin-bottom:var(--sp-4);">Subscribe &amp; Save 20%</div>
+          <button class="product-card-cta" aria-label="Shop Lumbrokinase Enzymes">Shop Now →</button>
+        </div>
+      </article>
+
+      <!-- P4: Shilajit -->
+      <article class="product-card" role="listitem" data-category="longevity">
+        <div class="product-card-image">
+          <div class="product-card-img-placeholder">
+            <div class="product-circle">S</div>
+          </div>
+          <div class="card-goal-tag">Longevity</div>
+          <div class="card-clinical-badge">Clinical Dose</div>
+        </div>
+        <div class="product-card-body">
+          <div class="product-benefit-tag">Energy · Cellular Health</div>
+          <h3 class="product-card-name">Shilajit Capsules 1000mg</h3>
+          <div class="product-card-stars">
+            <div class="stars" aria-label="5 stars">★★★★★</div>
+            <span style="font-size:var(--t-micro); color:rgba(255,255,255,0.4);">(228)</span>
+          </div>
+          <div class="product-price-row">
+            <span class="price-subscribe">$43.99</span>
+            <span class="price-onetime">$54.99</span>
+          </div>
+          <div style="font-size:var(--t-micro); color:var(--c-green); margin-bottom:var(--sp-4);">Subscribe &amp; Save 20%</div>
+          <button class="product-card-cta" aria-label="Shop Shilajit Capsules">Shop Now →</button>
+        </div>
+      </article>
+
+      <!-- P5: HMB + Creatine -->
+      <article class="product-card" role="listitem" data-category="performance">
+        <div class="product-card-image">
+          <div class="product-card-img-placeholder">
+            <div class="product-circle">H</div>
+          </div>
+          <div class="card-goal-tag">Performance</div>
+          <div class="card-clinical-badge">Clinical Dose</div>
+        </div>
+        <div class="product-card-body">
+          <div class="product-benefit-tag">Muscle · ATP + Protein Synthesis</div>
+          <h3 class="product-card-name">HMB + Creatine</h3>
+          <div class="product-card-stars">
+            <div class="stars" aria-label="4.8 stars">★★★★★</div>
+            <span style="font-size:var(--t-micro); color:rgba(255,255,255,0.4);">(341)</span>
+          </div>
+          <div class="product-price-row">
+            <span class="price-subscribe">$37.99</span>
+            <span class="price-onetime">$47.99</span>
+          </div>
+          <div style="font-size:var(--t-micro); color:var(--c-green); margin-bottom:var(--sp-4);">Subscribe &amp; Save 20%</div>
+          <button class="product-card-cta" aria-label="Shop HMB + Creatine">Shop Now →</button>
+        </div>
+      </article>
+
+      <!-- P6: HMB D3 + K2 -->
+      <article class="product-card" role="listitem" data-category="performance">
+        <div class="product-card-image">
+          <div class="product-card-img-placeholder">
+            <div class="product-circle">D</div>
+          </div>
+          <div class="card-goal-tag">Performance</div>
+          <div class="card-clinical-badge">Clinical Dose</div>
+        </div>
+        <div class="product-card-body">
+          <div class="product-benefit-tag">Muscle · Bone Density</div>
+          <h3 class="product-card-name">HMB D3 + K2</h3>
+          <div class="product-card-stars">
+            <div class="stars" aria-label="4.9 stars">★★★★★</div>
+            <span style="font-size:var(--t-micro); color:rgba(255,255,255,0.4);">(156)</span>
+          </div>
+          <div class="product-price-row">
+            <span class="price-subscribe">$35.99</span>
+            <span class="price-onetime">$44.99</span>
+          </div>
+          <div style="font-size:var(--t-micro); color:var(--c-green); margin-bottom:var(--sp-4);">Subscribe &amp; Save 20%</div>
+          <button class="product-card-cta" aria-label="Shop HMB D3 + K2">Shop Now →</button>
+        </div>
+      </article>
+
+    </div>
+
+    <!-- 7th Product (P7) — centred below grid -->
+    <div style="display:flex; justify-content:center; margin-top:var(--sp-4);">
+      <article class="product-card product-card-7th fade-up" data-category="performance">
+        <div class="product-card-image">
+          <div class="product-card-img-placeholder">
+            <div class="product-circle">G</div>
+          </div>
+          <div class="card-goal-tag">Performance</div>
+          <div class="card-clinical-badge">Clinical Dose</div>
+        </div>
+        <div class="product-card-body">
+          <div class="product-benefit-tag">Muscle Synthesis · mTOR Activation</div>
+          <h3 class="product-card-name">HMB + L-Leucine Gummies</h3>
+          <div class="product-card-stars">
+            <div class="stars" aria-label="4.8 stars">★★★★★</div>
+            <span style="font-size:var(--t-micro); color:rgba(255,255,255,0.4);">(203)</span>
+          </div>
+          <div class="product-price-row">
+            <span class="price-subscribe">$33.99</span>
+            <span class="price-onetime">$42.99</span>
+          </div>
+          <div style="font-size:var(--t-micro); color:var(--c-green); margin-bottom:var(--sp-4);">Subscribe &amp; Save 20%</div>
+          <button class="product-card-cta" aria-label="Shop HMB + L-Leucine Gummies">Shop Now →</button>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+   M6 — BENEFITS GRID
+   ============================================================ -->
+<section class="benefits-grid-section" id="benefits">
+  <div class="container">
+    <div class="section-header fade-up">
+      <div class="section-eyebrow" style="justify-content:center;">Why Boscent</div>
+      <h2 class="section-headline" style="text-align:center;">
+        The <em>Standard</em> We Hold Ourselves To
+      </h2>
+    </div>
+    <div class="benefits-grid fade-up" role="list">
+      <div class="benefit-tile" role="listitem">
+        <div class="benefit-icon-wrap" aria-hidden="true">
+          <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M9 3h6v4H9z"/><path d="M12 7v6"/><path d="M9 13h6"/><circle cx="8" cy="19" r="2"/><circle cx="16" cy="19" r="2"/><path d="M8 17v-4h8v4"/></svg>
+        </div>
+        <h3 class="benefit-title">Clinical Doses</h3>
+        <p class="benefit-desc">Every ingredient dosed at the exact amount used in published human clinical trials — never a token dose added for label marketing.</p>
+      </div>
+      <div class="benefit-tile" role="listitem">
+        <div class="benefit-icon-wrap" aria-hidden="true">
+          <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="9" y1="13" x2="15" y2="13"/><line x1="9" y1="17" x2="15" y2="17"/></svg>
+        </div>
+        <h3 class="benefit-title">Full Transparency</h3>
+        <p class="benefit-desc">Zero proprietary blends. Every ingredient and every milligram is disclosed on our label — no hidden formulas.</p>
+      </div>
+      <div class="benefit-tile" role="listitem">
+        <div class="benefit-icon-wrap" aria-hidden="true">
+          <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><polyline points="9 12 11 14 15 10"/></svg>
+        </div>
+        <h3 class="benefit-title">Third-Party Tested</h3>
+        <p class="benefit-desc">Independent lab testing for purity, potency, and contaminants on every batch. COA available on request.</p>
+      </div>
+      <div class="benefit-tile" role="listitem">
+        <div class="benefit-icon-wrap" aria-hidden="true">
+          <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg>
+        </div>
+        <h3 class="benefit-title">Premium Sourcing</h3>
+        <p class="benefit-desc">We source trademarked, bioavailable forms of each ingredient — not the cheapest raw material that fits the label.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+   M7 — INGREDIENT EDUCATION
+   ============================================================ -->
+<section class="ingredient-edu" id="ingredients">
+  <div class="container">
+    <div class="section-header fade-up" style="text-align:center; margin-bottom:var(--sp-8);">
+      <div class="section-eyebrow" style="justify-content:center;">Ingredient Science</div>
+      <h2 class="section-headline" style="text-align:center;">
+        Every Ingredient. <em>Explained.</em>
+      </h2>
+    </div>
+
+    <!-- Tabs Nav -->
+    <div class="ingredient-tabs-nav fade-up" role="tablist" aria-label="Ingredient tabs">
+      <button class="ing-tab active" role="tab" aria-selected="true" aria-controls="ing-panel-apigenin" id="ing-tab-apigenin">Apigenin</button>
+      <button class="ing-tab" role="tab" aria-selected="false" aria-controls="ing-panel-cistanche" id="ing-tab-cistanche">Cistanche</button>
+      <button class="ing-tab" role="tab" aria-selected="false" aria-controls="ing-panel-lumbrokinase" id="ing-tab-lumbrokinase">Lumbrokinase</button>
+      <button class="ing-tab" role="tab" aria-selected="false" aria-controls="ing-panel-shilajit" id="ing-tab-shilajit">Shilajit</button>
+      <button class="ing-tab" role="tab" aria-selected="false" aria-controls="ing-panel-hmb" id="ing-tab-hmb">HMB</button>
+    </div>
+
+    <!-- Tab Panels -->
+    <div class="ing-tab-content fade-up active" role="tabpanel" id="ing-panel-apigenin" aria-labelledby="ing-tab-apigenin">
+      <div class="ing-detail">
+        <div class="ing-meta-row"><span class="clinical-badge">✓ Clinical Dose</span></div>
+        <h3 class="ing-name">Apigenin</h3>
+        <div class="ing-dose">100mg · 98% Chamomile Extract</div>
+        <p class="ing-mechanism">Apigenin is a naturally occurring bioflavonoid and partial agonist at GABA-A receptors — the same receptors targeted by sleep medications, but without the dependency risk. At the clinical 100mg dose, apigenin has been shown to reduce sleep latency, improve sleep quality, and modulate cortisol response without producing daytime grogginess or tolerance.</p>
+        <div class="citation-chips" role="list" aria-label="Research citations">
+          <div class="citation-chip" role="listitem">📄 Phytomedicine, 2021</div>
+          <div class="citation-chip" role="listitem">📄 J. Ethnopharmacology, 2017</div>
+          <div class="citation-chip" role="listitem">📄 Sleep Medicine Reviews, 2019</div>
+        </div>
+      </div>
+      <div class="ing-photo"><div class="ing-photo-placeholder"><div class="ing-photo-icon">🌸</div><div class="ing-photo-label">Chamomile / Apigenin crystal</div></div></div>
+    </div>
+
+    <div class="ing-tab-content fade-up" role="tabpanel" id="ing-panel-cistanche" aria-labelledby="ing-tab-cistanche" hidden>
+      <div class="ing-detail">
+        <div class="ing-meta-row"><span class="clinical-badge">✓ Clinical Dose</span></div>
+        <h3 class="ing-name">Cistanche Tubulosa</h3>
+        <div class="ing-dose">500mg · 40% Echinacoside Extract</div>
+        <p class="ing-mechanism">Cistanche tubulosa is a desert-grown adaptogen used for centuries in traditional medicine. At 500mg clinical dose, it supports healthy testosterone levels by modulating the hypothalamic-pituitary-gonadal axis. Studies show significant improvements in reproductive health markers, muscular endurance, and cognitive function without hormonal disruption.</p>
+        <div class="citation-chips" role="list" aria-label="Research citations">
+          <div class="citation-chip" role="listitem">📄 J. Ethnopharmacology, 2020</div>
+          <div class="citation-chip" role="listitem">📄 Andrologia, 2019</div>
+          <div class="citation-chip" role="listitem">📄 Phytotherapy Research, 2021</div>
+        </div>
+      </div>
+      <div class="ing-photo"><div class="ing-photo-placeholder"><div class="ing-photo-icon">🌿</div><div class="ing-photo-label">Cistanche Tubulosa dried stem</div></div></div>
+    </div>
+
+    <div class="ing-tab-content fade-up" role="tabpanel" id="ing-panel-lumbrokinase" aria-labelledby="ing-tab-lumbrokinase" hidden>
+      <div class="ing-detail">
+        <div class="ing-meta-row"><span class="clinical-badge">✓ Clinical Dose</span></div>
+        <h3 class="ing-name">Lumbrokinase</h3>
+        <div class="ing-dose">40mg · 600,000 IU Fibrinolytic Activity</div>
+        <p class="ing-mechanism">Lumbrokinase is a group of fibrinolytic enzymes derived from earthworms, clinically studied for cardiovascular support. At 40mg, it promotes healthy blood viscosity and circulation by supporting the body's natural fibrinolytic pathways. Research demonstrates significant improvements in blood flow markers without the side effects of pharmaceutical anticoagulants.</p>
+        <div class="citation-chips" role="list" aria-label="Research citations">
+          <div class="citation-chip" role="listitem">📄 Thrombosis Research, 2018</div>
+          <div class="citation-chip" role="listitem">📄 J. Cardiovascular Pharmacology, 2020</div>
+          <div class="citation-chip" role="listitem">📄 Biomedicine & Pharmacotherapy, 2019</div>
+        </div>
+      </div>
+      <div class="ing-photo"><div class="ing-photo-placeholder"><div class="ing-photo-icon">🔬</div><div class="ing-photo-label">Lumbrokinase enzyme crystal</div></div></div>
+    </div>
+
+    <div class="ing-tab-content fade-up" role="tabpanel" id="ing-panel-shilajit" aria-labelledby="ing-tab-shilajit" hidden>
+      <div class="ing-detail">
+        <div class="ing-meta-row"><span class="clinical-badge">✓ Clinical Dose</span></div>
+        <h3 class="ing-name">Shilajit</h3>
+        <div class="ing-dose">1000mg · Purified Himalayan Resin (50% Fulvic Acid)</div>
+        <p class="ing-mechanism">Shilajit is a mineral-rich resin formed over centuries in Himalayan rock. At the clinical 1000mg dose, it delivers over 85 minerals and fulvic acid that enhance mitochondrial energy production (ATP synthesis), support CoQ10 levels, and improve cellular nutrient uptake. Clinical trials show increased energy, reduced fatigue, and improved testosterone levels in men.</p>
+        <div class="citation-chips" role="list" aria-label="Research citations">
+          <div class="citation-chip" role="listitem">📄 Andrologia, 2016</div>
+          <div class="citation-chip" role="listitem">📄 J. Medicinal Food, 2019</div>
+          <div class="citation-chip" role="listitem">📄 Phytotherapy Research, 2020</div>
+        </div>
+      </div>
+      <div class="ing-photo"><div class="ing-photo-placeholder"><div class="ing-photo-icon">🏔️</div><div class="ing-photo-label">Purified Himalayan Shilajit resin</div></div></div>
+    </div>
+
+    <div class="ing-tab-content fade-up" role="tabpanel" id="ing-panel-hmb" aria-labelledby="ing-tab-hmb" hidden>
+      <div class="ing-detail">
+        <div class="ing-meta-row"><span class="clinical-badge">✓ Clinical Dose</span></div>
+        <h3 class="ing-name">HMB (β-Hydroxy β-Methylbutyrate)</h3>
+        <div class="ing-dose">3000mg · Free Acid Form</div>
+        <p class="ing-mechanism">HMB is a metabolite of the essential amino acid leucine, clinically proven to reduce muscle protein breakdown and enhance recovery. At the 3g clinical dose, HMB activates the mTOR pathway for protein synthesis while simultaneously inhibiting the ubiquitin-proteasome proteolytic pathway. Studies show significant gains in lean mass, strength, and faster recovery from exercise-induced muscle damage.</p>
+        <div class="citation-chips" role="list" aria-label="Research citations">
+          <div class="citation-chip" role="listitem">📄 J. International Society Sports Nutrition, 2020</div>
+          <div class="citation-chip" role="listitem">📄 British J. Nutrition, 2018</div>
+          <div class="citation-chip" role="listitem">📄 Nutrients, 2019</div>
+        </div>
+      </div>
+      <div class="ing-photo"><div class="ing-photo-placeholder"><div class="ing-photo-icon">💪</div><div class="ing-photo-label">HMB crystalline powder</div></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+   M8 — HOW IT WORKS
+   ============================================================ -->
+<section class="how-it-works" id="how">
+  <div class="container">
+    <div class="section-header fade-up" style="text-align:center;">
+      <div class="section-eyebrow" style="justify-content:center;">Simple Process</div>
+      <h2 class="section-headline" style="text-align:center;">
+        Three Steps to<br><em>Feeling the Difference</em>
+      </h2>
+    </div>
+    <div class="how-steps fade-up" role="list">
+      <div class="how-step" role="listitem">
+        <div class="how-step-num" aria-hidden="true">01</div>
+        <div class="how-step-icon" aria-hidden="true">🎯</div>
+        <h3 class="how-step-title">Choose Your Formula</h3>
+        <p class="how-step-desc">Take our 2-minute quiz and we'll match you to the exact formula — or formulas — that target your specific health goals.</p>
+      </div>
+      <div class="how-step" role="listitem">
+        <div class="how-step-num" aria-hidden="true">02</div>
+        <div class="how-step-icon" aria-hidden="true">🔄</div>
+        <h3 class="how-step-title">Subscribe &amp; Save</h3>
+        <p class="how-step-desc">Subscribe to save 20% and receive your clinical-dose formulas monthly. Pause, swap, or cancel anytime — no friction.</p>
+      </div>
+      <div class="how-step" role="listitem">
+        <div class="how-step-num" aria-hidden="true">03</div>
+        <div class="how-step-icon" aria-hidden="true">⚡</div>
+        <h3 class="how-step-title">Feel the Difference</h3>
+        <p class="how-step-desc">Experience what clinical doses actually feel like. Your body responds differently when it gets the amount that the science demands.</p>
+      </div>
+    </div>
+    <div style="text-align:center; margin-top:var(--sp-8);">
+      <button class="btn-primary">Take the Quiz →</button>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+   M9 — UGC WALL
+   ============================================================ -->
+<section class="ugc-wall" id="ugc">
+  <div class="container">
+    <div class="section-header fade-up" style="text-align:center;">
+      <div class="section-eyebrow" style="justify-content:center;">Real Results</div>
+      <h2 class="section-headline" style="text-align:center;">
+        The Boscent <em>Community</em>
+      </h2>
+    </div>
+    <div class="ugc-grid fade-up" role="list" aria-label="Customer photos">
+      <div class="ugc-card" role="listitem">
+        <div class="ugc-photo ugc-h1" aria-hidden="true">📸</div>
+        <div class="ugc-meta">
+          <div class="ugc-handle">@alexfit.uk</div>
+          <div class="stars" style="font-size:0.75rem; margin-bottom:4px;">★★★★★</div>
+          <div class="ugc-quote">"First time I've actually felt the difference with a sleep formula. Real sleep."</div>
+        </div>
+      </div>
+      <div class="ugc-card" role="listitem">
+        <div class="ugc-photo ugc-h3" aria-hidden="true">📸</div>
+        <div class="ugc-meta">
+          <div class="ugc-handle">@sarahwellness</div>
+          <div class="stars" style="font-size:0.75rem; margin-bottom:4px;">★★★★★</div>
+          <div class="ugc-quote">"Love that I can actually read every ingredient and understand why it's there."</div>
+        </div>
+      </div>
+      <div class="ugc-card" role="listitem">
+        <div class="ugc-photo ugc-h2" aria-hidden="true">📸</div>
+        <div class="ugc-meta">
+          <div class="ugc-handle">@marcoperformance</div>
+          <div class="stars" style="font-size:0.75rem; margin-bottom:4px;">★★★★★</div>
+          <div class="ugc-quote">"Switched from a big brand. Nothing compares to clinical doses."</div>
+        </div>
+      </div>
+      <div class="ugc-card" role="listitem">
+        <div class="ugc-photo ugc-h4" aria-hidden="true">📸</div>
+        <div class="ugc-meta">
+          <div class="ugc-handle">@lindbiohealth</div>
+          <div class="stars" style="font-size:0.75rem; margin-bottom:4px;">★★★★★</div>
+          <div class="ugc-quote">"As a nutritionist I'm obsessed. Finally a brand I can actually recommend."</div>
+        </div>
+      </div>
+      <div class="ugc-card" role="listitem">
+        <div class="ugc-photo ugc-h2" aria-hidden="true">📸</div>
+        <div class="ugc-meta">
+          <div class="ugc-handle">@jakethomas_life</div>
+          <div class="stars" style="font-size:0.75rem; margin-bottom:4px;">★★★★★</div>
+          <div class="ugc-quote">"The Shilajit is unreal. Energy levels I haven't felt in years."</div>
+        </div>
+      </div>
+      <div class="ugc-card" role="listitem">
+        <div class="ugc-photo ugc-h3" aria-hidden="true">📸</div>
+        <div class="ugc-meta">
+          <div class="ugc-handle">@emilyhealthco</div>
+          <div class="stars" style="font-size:0.75rem; margin-bottom:4px;">★★★★★</div>
+          <div class="ugc-quote">"Subscription is easy, products are incredible. Never going back."</div>
+        </div>
+      </div>
+      <div class="ugc-card" role="listitem">
+        <div class="ugc-photo ugc-h1" aria-hidden="true">📸</div>
+        <div class="ugc-meta">
+          <div class="ugc-handle">@biohackdan</div>
+          <div class="stars" style="font-size:0.75rem; margin-bottom:4px;">★★★★★</div>
+          <div class="ugc-quote">"Every biohacker I know is switching to Boscent now."</div>
+        </div>
+      </div>
+      <div class="ugc-card" role="listitem">
+        <div class="ugc-photo ugc-h2" aria-hidden="true">📸</div>
+        <div class="ugc-meta">
+          <div class="ugc-handle">@priyafitlife</div>
+          <div class="stars" style="font-size:0.75rem; margin-bottom:4px;">★★★★★</div>
+          <div class="ugc-quote">"Transparent, tested, and it actually works. What more do you need?"</div>
+        </div>
+      </div>
+    </div>
+    <div class="ugc-cta-row fade-up">
+      <button class="btn-secondary">Read All Reviews</button>
+      <button class="btn-primary">Share Your Story →</button>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+   M10 — TESTIMONIALS (EDITORIAL)
+   ============================================================ -->
+<section class="testimonials" id="reviews">
+  <div class="container">
+    <div class="section-header fade-up" style="text-align:center;">
+      <div class="section-eyebrow" style="justify-content:center;">Customer Stories</div>
+      <h2 class="section-headline" style="text-align:center;">
+        Real People. <em>Real Results.</em>
+      </h2>
+    </div>
+    <div class="testimonials-grid fade-up" role="list">
+      <!-- Featured Review -->
+      <article class="review-card featured" role="listitem">
+        <div class="review-stars-row">
+          <div class="stars" aria-label="5 stars">★★★★★</div>
+          <div class="verified-badge">✓ Verified Purchase</div>
+        </div>
+        <p class="review-quote">
+          "I've tried dozens of sleep supplements over the years — melatonin, magnesium, everything. 
+          Nothing has worked like Apigenin. I fall asleep faster, stay asleep through the night, 
+          and wake up feeling genuinely rested for the first time I can remember. 
+          The fact that every dose is backed by actual research made me trust it immediately. 
+          This is the only supplement I've ever subscribed to without hesitation."
+        </p>
+        <div class="review-author">
+          <div class="review-avatar" aria-hidden="true">JM</div>
+          <div>
+            <div class="review-name">James Mitchell</div>
+            <div class="review-occupation">Software Engineer · London, UK</div>
+          </div>
+        </div>
+      </article>
+
+      <!-- Standard Review 1 -->
+      <article class="review-card" role="listitem">
+        <div class="review-stars-row">
+          <div class="stars" aria-label="5 stars">★★★★★</div>
+          <div class="verified-badge">✓ Verified</div>
+        </div>
+        <p class="review-quote">
+          "As a competitive athlete, I'm hyper-critical about everything I put in my body. 
+          Boscent is the first brand where I've read every label and had zero questions. 
+          The HMB + Creatine formula is in my daily stack permanently."
+        </p>
+        <div class="review-author">
+          <div class="review-avatar" aria-hidden="true">SR</div>
+          <div>
+            <div class="review-name">Sophie Richards</div>
+            <div class="review-occupation">CrossFit Athlete</div>
+          </div>
+        </div>
+      </article>
+
+      <!-- Standard Review 2 -->
+      <article class="review-card" role="listitem">
+        <div class="review-stars-row">
+          <div class="stars" aria-label="5 stars">★★★★★</div>
+          <div class="verified-badge">✓ Verified</div>
+        </div>
+        <p class="review-quote">
+          "I'm a functional medicine physician and I actively recommend Boscent to my patients. 
+          Clinical doses, third-party testing, and transparent sourcing. 
+          It's a complete rarity in this industry."
+        </p>
+        <div class="review-author">
+          <div class="review-avatar" aria-hidden="true">DK</div>
+          <div>
+            <div class="review-name">Dr. Daniel Kim</div>
+            <div class="review-occupation">Functional Medicine Physician</div>
+          </div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+   M11 — COMPARISON TABLE
+   ============================================================ -->
+<section class="comparison" id="compare">
+  <div class="container">
+    <div class="section-header fade-up" style="text-align:center;">
+      <div class="section-eyebrow" style="justify-content:center;">How We Compare</div>
+      <h2 class="section-headline" style="text-align:center;">
+        Boscent vs. <em>The Market</em>
+      </h2>
+    </div>
+    <div style="overflow-x:auto;" class="fade-up">
+      <table class="comparison-table" role="table" aria-label="Product comparison: Boscent vs Generic Supplements">
+        <thead>
+          <tr>
+            <th scope="col" style="text-align:left; color:rgba(255,255,255,0.4); font-family:'Syne',sans-serif; font-size:var(--t-label); font-weight:700; text-transform:uppercase; letter-spacing:0.06em;">Criteria</th>
+            <th scope="col" class="col-boscent col-boscent-top">
+              <div class="col-header-boscent">BOSCENT</div>
+              <div style="font-size:var(--t-micro); color:rgba(61,214,140,0.6); font-weight:500; margin-top:2px;">Clinical Standard</div>
+            </th>
+            <th scope="col">
+              <div class="col-header-generic">Generic Brand</div>
+              <div style="font-size:var(--t-micro); color:rgba(255,255,255,0.55); font-weight:500; margin-top:2px;">Market Average</div>
+            </th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Clinical Dose Accuracy</td>
+            <td class="col-boscent"><span class="check">✓ Always</span></td>
+            <td><span class="cross">✕ Rarely</span></td>
+          </tr>
+          <tr>
+            <td>Full Label Transparency</td>
+            <td class="col-boscent"><span class="check">✓ Always</span></td>
+            <td><span class="cross">✕ Proprietary Blend</span></td>
+          </tr>
+          <tr>
+            <td>Third-Party Testing (per batch)</td>
+            <td class="col-boscent"><span class="check">✓ Every Batch</span></td>
+            <td><span class="dash">— Occasional</span></td>
+          </tr>
+          <tr>
+            <td>COA Available on Request</td>
+            <td class="col-boscent"><span class="check">✓ Yes</span></td>
+            <td><span class="cross">✕ No</span></td>
+          </tr>
+          <tr>
+            <td>Premium Trademarked Forms</td>
+            <td class="col-boscent"><span class="check">✓ Always</span></td>
+            <td><span class="cross">✕ Cheap Raw Material</span></td>
+          </tr>
+          <tr>
+            <td>GMP Certified Facility</td>
+            <td class="col-boscent"><span class="check">✓ GMP Certified</span></td>
+            <td><span class="dash">— Sometimes</span></td>
+          </tr>
+          <tr>
+            <td>Zero Fillers / Additives</td>
+            <td class="col-boscent"><span class="check">✓ Clean Label</span></td>
+            <td><span class="cross">✕ Often Added</span></td>
+          </tr>
+          <tr style="border-bottom:0">
+            <td>30-Day Money-Back Guarantee</td>
+            <td class="col-boscent col-boscent-bottom"><span class="check">✓ Full Refund</span></td>
+            <td><span class="cross">✕ No Guarantee</span></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+   M12 — BUNDLE / STACK FEATURE
+   ============================================================ -->
+<section class="bundle-section" id="bundles">
+  <div class="container">
+    <div class="section-header fade-up" style="text-align:center;">
+      <div class="section-eyebrow" style="justify-content:center;">Best Value</div>
+      <h2 class="section-headline" style="text-align:center;">
+        Curated <em>Stacks</em> for Maximum Results
+      </h2>
+    </div>
+    <div class="bundle-grid fade-up">
+
+      <!-- Bundle 1: Sleep Stack -->
+      <div class="bundle-card" role="article" aria-label="Sleep Optimiser Stack bundle">
+        <div>
+          <span class="bundle-badge">Most Popular</span>
+        </div>
+        <h3 class="bundle-title">Sleep Optimiser Stack</h3>
+        <div class="bundle-products" role="list" aria-label="Products in stack">
+          <div class="bundle-product-mini" role="listitem">
+            <div class="bundle-product-circle" aria-hidden="true">A</div>
+            <div class="bundle-product-name">Apigenin 100mg</div>
+          </div>
+          <div class="bundle-product-mini" role="listitem">
+            <div class="bundle-product-circle" aria-hidden="true">S</div>
+            <div class="bundle-product-name">Shilajit 1000mg</div>
+          </div>
+          <div class="bundle-product-mini" role="listitem">
+            <div class="bundle-product-circle" aria-hidden="true">D</div>
+            <div class="bundle-product-name">HMB D3 + K2</div>
+          </div>
+        </div>
+        <div class="bundle-price-row">
+          <span class="bundle-price">$89.99</span>
+          <span class="bundle-savings">Save $35</span>
+        </div>
+        <div class="bundle-ingredients" role="list" aria-label="Key ingredients">
+          <span class="bundle-ing-tag" role="listitem">Apigenin</span>
+          <span class="bundle-ing-tag" role="listitem">Fulvic Acid</span>
+          <span class="bundle-ing-tag" role="listitem">Vitamin D3</span>
+          <span class="bundle-ing-tag" role="listitem">Vitamin K2</span>
+          <span class="bundle-ing-tag" role="listitem">HMB</span>
+        </div>
+        <button class="btn-atc" aria-label="Add Sleep Optimiser Stack to cart">Add Stack to Cart →</button>
+      </div>
+
+      <!-- Bundle 2: Performance Stack -->
+      <div class="bundle-card" role="article" aria-label="Performance Stack bundle">
+        <div>
+          <span class="bundle-badge" style="background: var(--c-white); color: var(--c-bg);">Performance</span>
+        </div>
+        <h3 class="bundle-title">Performance Stack</h3>
+        <div class="bundle-products" role="list" aria-label="Products in stack">
+          <div class="bundle-product-mini" role="listitem">
+            <div class="bundle-product-circle" aria-hidden="true">H</div>
+            <div class="bundle-product-name">HMB + Creatine</div>
+          </div>
+          <div class="bundle-product-mini" role="listitem">
+            <div class="bundle-product-circle" aria-hidden="true">C</div>
+            <div class="bundle-product-name">Cistanche 500mg</div>
+          </div>
+          <div class="bundle-product-mini" role="listitem">
+            <div class="bundle-product-circle" aria-hidden="true">G</div>
+            <div class="bundle-product-name">L-Leucine Gummies</div>
+          </div>
+        </div>
+        <div class="bundle-price-row">
+          <span class="bundle-price">$99.99</span>
+          <span class="bundle-savings">Save $32</span>
+        </div>
+        <div class="bundle-ingredients" role="list" aria-label="Key ingredients">
+          <span class="bundle-ing-tag" role="listitem">HMB</span>
+          <span class="bundle-ing-tag" role="listitem">Creatine</span>
+          <span class="bundle-ing-tag" role="listitem">Echinacoside</span>
+          <span class="bundle-ing-tag" role="listitem">L-Leucine</span>
+          <span class="bundle-ing-tag" role="listitem">mTOR</span>
+        </div>
+        <button class="btn-atc" aria-label="Add Performance Stack to cart">Add Stack to Cart →</button>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+   M13 — GUARANTEE BLOCK
+   ============================================================ -->
+<section class="guarantee-band" id="guarantee">
+  <div class="container">
+    <div class="guarantee-inner fade-up">
+      <div class="guarantee-shield" role="img" aria-label="30-day guarantee shield">🛡</div>
+      <h2 class="guarantee-headline">30-Day Guarantee. Zero Risk.</h2>
+      <p class="guarantee-copy">
+        If you don't feel the difference within 30 days, we'll refund every penny — 
+        no questions asked, no lengthy return process. We're confident in our formulas 
+        because the science backs them up. Your satisfaction is our guarantee.
+      </p>
+      <button class="btn-primary lg" style="background:var(--c-bg); color:var(--c-green); border:1px solid var(--c-bg);">Shop Now →</button>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+   M14 — FAQ ACCORDION
+   ============================================================ -->
+<section class="faq-section" id="faq">
+  <div class="container">
+    <div class="section-header fade-up" style="text-align:center;">
+      <div class="section-eyebrow" style="justify-content:center;">Got Questions?</div>
+      <h2 class="section-headline" style="text-align:center;">
+        Frequently Asked <em>Questions</em>
+      </h2>
+    </div>
+    <div class="faq-grid fade-up">
+      <div class="faq-col">
+        <div class="faq-item open" role="group">
+          <div class="faq-q" role="button" aria-expanded="true" tabindex="0">
+            What does "clinical dose" actually mean?
+            <div class="faq-icon" aria-hidden="true">−</div>
+          </div>
+          <div class="faq-a" style="display:block;">
+            A clinical dose is the exact quantity of an ingredient that was shown to produce a measurable, 
+            significant effect in a published human clinical trial. Most supplements include 
+            "window dressing" doses — small enough to list on the label but too low to do anything. 
+            Every Boscent formula is dosed at the clinically validated threshold.
+          </div>
+        </div>
+        <div class="faq-item" role="group">
+          <div class="faq-q" role="button" aria-expanded="false" tabindex="0">
+            Can I cancel my subscription at any time?
+            <div class="faq-icon" aria-hidden="true">+</div>
+          </div>
+          <div class="faq-a">
+            Yes — absolutely. Manage, pause, swap products, or cancel your subscription entirely 
+            through your customer portal with one click. No phone calls. No hoops. No catches.
+          </div>
+        </div>
+        <div class="faq-item" role="group">
+          <div class="faq-q" role="button" aria-expanded="false" tabindex="0">
+            How do I know which formula is right for me?
+            <div class="faq-icon" aria-hidden="true">+</div>
+          </div>
+          <div class="faq-a">
+            Take our 2-minute goal quiz and we'll recommend the exact formula — or stack — 
+            that matches your health objectives and lifestyle. It takes the guesswork out of supplementation.
+          </div>
+        </div>
+      </div>
+      <div class="faq-col">
+        <div class="faq-item" role="group">
+          <div class="faq-q" role="button" aria-expanded="false" tabindex="0">
+            Are your products third-party tested?
+            <div class="faq-icon" aria-hidden="true">+</div>
+          </div>
+          <div class="faq-a">
+            Yes. Every batch is independently tested by a certified third-party laboratory 
+            for purity, potency, heavy metals, and microbiological contaminants. 
+            Certificates of Analysis are available on request for any product.
+          </div>
+        </div>
+        <div class="faq-item" role="group">
+          <div class="faq-q" role="button" aria-expanded="false" tabindex="0">
+            How long does it take to feel results?
+            <div class="faq-icon" aria-hidden="true">+</div>
+          </div>
+          <div class="faq-a">
+            It depends on the formula. Sleep formulas like Apigenin are typically felt within 
+            the first night of use. Performance and longevity formulas like HMB and Shilajit 
+            typically show measurable effects within 2–4 weeks of consistent daily use.
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="faq-link fade-up">
+      <a href="#" class="faq-see-all">View All Questions →</a>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+   M15 — FINAL CTA BAND
+   ============================================================ -->
+<section class="cta-band" id="start">
+  <div class="container">
+    <div class="cta-band-content fade-up">
+      <div class="section-eyebrow" style="justify-content:center; margin-bottom:var(--sp-4);">Start Today</div>
+      <h2 class="cta-band-headline">
+        Your Body Deserves<br>
+        <em>Clinical Doses.</em>
+      </h2>
+      <p class="cta-band-sub">
+        Join 15,000+ customers experiencing what science-backed supplementation actually feels like.
+      </p>
+      <div class="cta-band-btns">
+        <button class="btn-primary lg" aria-label="Start a subscription">Start Subscription →</button>
+        <button class="btn-secondary" aria-label="Shop all products">Shop All Products</button>
+      </div>
+      <div class="cta-micro-trust" role="list" aria-label="Trust signals">
+        <div class="cta-micro-item" role="listitem">
+          <span class="cta-micro-icon" aria-hidden="true">🚚</span> Free Shipping Over $60
+        </div>
+        <div class="cta-micro-item" role="listitem">
+          <span class="cta-micro-icon" aria-hidden="true">↩</span> Cancel Anytime
+        </div>
+        <div class="cta-micro-item" role="listitem">
+          <span class="cta-micro-icon" aria-hidden="true">🛡</span> 30-Day Guarantee
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+   FOOTER
+   ============================================================ -->
+<footer class="footer" role="contentinfo">
+  <div class="container">
+    <div class="footer-grid">
+      <!-- Col 1: Brand -->
+      <div class="footer-brand">
+        <div class="footer-logo">BOSCENT<span>.</span></div>
+        <p class="footer-tagline">
+          Clinical-dose supplements. Fully transparent. 
+          Third-party tested. Built for people who take their health seriously.
+        </p>
+        <div class="footer-socials" role="list" aria-label="Social media links">
+          <div class="social-btn" role="listitem" aria-label="Instagram">IG</div>
+          <div class="social-btn" role="listitem" aria-label="TikTok">TK</div>
+          <div class="social-btn" role="listitem" aria-label="Twitter/X">𝕏</div>
+          <div class="social-btn" role="listitem" aria-label="YouTube">YT</div>
+        </div>
+      </div>
+
+      <!-- Col 2: Shop -->
+      <div>
+        <div class="footer-col-title">Shop</div>
+        <ul class="footer-links" role="list">
+          <li><a href="#">All Products</a></li>
+          <li><a href="#">Sleep Formulas</a></li>
+          <li><a href="#">Performance Formulas</a></li>
+          <li><a href="#">Longevity Formulas</a></li>
+          <li><a href="#">Bundles &amp; Stacks</a></li>
+          <li><a href="#">Take the Quiz</a></li>
+        </ul>
+      </div>
+
+      <!-- Col 3: Company -->
+      <div>
+        <div class="footer-col-title">Company</div>
+        <ul class="footer-links" role="list">
+          <li><a href="#">About Boscent</a></li>
+          <li><a href="#">The Boscent Standard</a></li>
+          <li><a href="#">Ingredients Library</a></li>
+          <li><a href="#">Certifications</a></li>
+          <li><a href="#">Press</a></li>
+          <li><a href="#">Affiliates</a></li>
+        </ul>
+      </div>
+
+      <!-- Col 4: Support -->
+      <div>
+        <div class="footer-col-title">Support</div>
+        <ul class="footer-links" role="list">
+          <li><a href="#">FAQ</a></li>
+          <li><a href="#">Contact Us</a></li>
+          <li><a href="#">Shipping &amp; Returns</a></li>
+          <li><a href="#">Subscription Portal</a></li>
+          <li><a href="#">Track My Order</a></li>
+        </ul>
+        <div style="margin-top:var(--sp-6);">
+          <div class="footer-col-title">Newsletter</div>
+          <div style="font-size:var(--t-body-sm); color:rgba(255,255,255,0.6); margin-bottom:var(--sp-2);">Science-backed wellness, weekly.</div>
+          <div class="footer-email-capture">
+            <input class="footer-email-input" type="email" placeholder="your@email.com" aria-label="Email address for newsletter">
+            <button class="footer-email-btn" aria-label="Subscribe to newsletter">Join</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Footer Bottom -->
+    <div class="footer-bottom">
+      <div class="footer-legal">© 2026 Boscent Supplements. All rights reserved.</div>
+      <div class="footer-legal-links" role="list">
+        <a href="#" role="listitem">Privacy Policy</a>
+        <a href="#" role="listitem">Terms of Service</a>
+        <a href="#" role="listitem">Cookie Settings</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<!-- ============================================================
+   FIGMA ANNOTATION HELPER
+   ============================================================ -->
+<div class="figma-note" role="complementary" aria-label="Figma design notes">
+  <strong>📐 Figma Design Reference</strong>
+  Desktop: 1440px · Tablet: 768px · Mobile: 375px<br>
+  Font: Syne (headings) + DM Sans (body)<br>
+  Brand green: #3DD68C
+</div>
+
+<!-- ============================================================
+   JAVASCRIPT — Interactions
+   ============================================================ -->
+<script src="script.js"></script>
+
+<!-- Email Capture Popup -->
+<div class="email-popup-overlay" id="emailPopup">
+  <div class="email-popup">
+    <button class="email-popup-close" aria-label="Close popup">✕</button>
+    <div class="email-popup-badge">Exclusive Offer</div>
+    <h2>Get 10% Off Your First Order</h2>
+    <p>Join 15,000+ customers who trust Boscent for science-backed supplements.</p>
+    <form class="email-popup-form" onsubmit="event.preventDefault(); document.getElementById('emailPopup').classList.remove('open'); document.body.style.overflow='';">
+      <input class="email-popup-input" type="email" placeholder="your@email.com" required aria-label="Email address">
+      <button class="email-popup-submit" type="submit">Get 10% Off</button>
+    </form>
+    <div class="email-popup-note">No spam. Unsubscribe anytime.</div>
+  </div>
+</div>
+
+<!-- Cart Drawer -->
+<div class="cart-drawer-overlay" id="cartOverlay"></div>
+<div class="cart-drawer" id="cartDrawer">
+  <div class="cart-drawer-header">
+    <div class="cart-drawer-title">Your Cart</div>
+    <button class="cart-drawer-close" aria-label="Close cart">✕</button>
+  </div>
+  <div class="cart-drawer-body">
+    <div class="cart-empty">
+      <div class="cart-empty-icon">🛒</div>
+      <div class="cart-empty-text">Your cart is empty</div>
+      <a href="#products" class="btn btn-primary" onclick="closeCart()">Start Shopping</a>
+    </div>
+  </div>
+  <div class="cart-upsell">
+    <div class="cart-upsell-title">Complete Your Stack</div>
+    <div class="cart-upsell-text">Add a second product and save 15% on your order.</div>
+  </div>
+  <div class="cart-drawer-footer">
+    <button class="cart-checkout-btn" disabled>Checkout</button>
+  </div>
+</div>
+
+<!-- UGC Lightbox -->
+<div class="ugc-lightbox" id="ugcLightbox">
+  <button class="ugc-lightbox-close" aria-label="Close lightbox">✕</button>
+  <div class="ugc-lightbox-content">
+    <div class="ugc-lightbox-photo">📷</div>
+    <div class="ugc-lightbox-body">
+      <div class="ugc-lightbox-handle"></div>
+      <div class="ugc-lightbox-stars"></div>
+      <div class="ugc-lightbox-quote"></div>
+    </div>
+  </div>
+</div>
+
+<!-- Mobile Sticky CTA Bar -->
+<div class="sticky-cta-bar" id="stickyCta">
+  <div class="sticky-cta-bar-inner">
+    <div class="sticky-cta-price">
+      $35.99<small>Subscribe &amp; Save 20%</small>
+    </div>
+    <button class="sticky-cta-btn">Add to Cart</button>
+  </div>
+</div>
+
+</body>
+</html>
